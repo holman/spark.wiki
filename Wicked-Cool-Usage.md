@@ -29,3 +29,19 @@ cat <file> |
     tr "\n" ',' |
     spark
 ```
+
+###Users login time since last reboot ([@ghedamat](https://github.com/ghedamat))
+
+```bash
+  # get users for a specific group
+  # needs to be improved 
+  users=$(getent group uquota | cut -d ':' -f 4 | tr ',' '\n')
+  gr=""
+  for i in $users
+    do
+    gr="$gr$(last | sort | grep $i | cut -c 67-71 | tr ":" " " | awk 'BEGIN {sum=0;  } {sum += $1*60+$2; } END { print sum}'),"
+  done
+  spark $gr
+```
+
+
