@@ -1,6 +1,6 @@
 Got any wicked cool usage of spark up your sleeve? Drop your code snippets here.
 
-### Number of commits in a repo, by author
+### Number of commits in a repo, by author ([@holman](https://github.com/holman))
 ```bash
 git shortlog -s |
     cut -f1 |
@@ -9,7 +9,7 @@ git shortlog -s |
     spark
 ```
 
-### Total run time of processes ###
+### Total run time of processes ([@daveycrockett](https://github.com/daveycrockett))
 ```bash
 ps -e | 
     tail -n +2 | 
@@ -20,7 +20,7 @@ ps -e |
     spark
 ```
 
-### Letter frequencies in a text file ###
+### Letter frequencies in a text file ([@daveycrockett](https://github.com/daveycrockett))
 ```bash
 cat <file> | 
     awk -vFS="" '{for(i=1;i<=NF;i++){ if($i~/[a-zA-Z]/) { w[tolower($i)]++} } }END{for(i in w) print i,w[i]}' | 
