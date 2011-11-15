@@ -45,3 +45,14 @@ cat <file> |
 ```
 
 
+###Number of HTTP requests per day ([@Eyjafjallajokull](https://github.com/Eyjafjallajokull))
+
+```bash
+cat /var/log/nginx/access.log | 
+    cut -d\  -f 4 | 
+    cut -d/ -f 1 | 
+    uniq -c | 
+    awk '{print $1}'| 
+    tr "\n" ',' | 
+    spark
+```
