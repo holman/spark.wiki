@@ -14,7 +14,7 @@ git shortlog -s |
 ps -e | 
     tail -n +2 | 
     cut -c 16-23 | 
-    sed -e "s/$/))/" -e "s/:/ + (60 * (/" -e "s/:/ + (60 *(/" | 
+    sed -e "s/$/))))/" -e "s/:/ + (60 * (/" -e "s/:/ + (60 *(/" | 
     bc | 
     tr "\n" ',' | 
     spark
