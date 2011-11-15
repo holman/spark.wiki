@@ -28,3 +28,4 @@ cat <file> |
     cut -c 3- |
     tr "\n" ',' |
     spark
+```
