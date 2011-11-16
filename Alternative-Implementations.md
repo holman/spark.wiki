@@ -45,3 +45,6 @@ textspark<br />
 ### Ruby
 
 [jcromartie](https://gist.github.com/1367091)
+
+### Java
+[java-spark](https://github.com/ystein/java-spark)
