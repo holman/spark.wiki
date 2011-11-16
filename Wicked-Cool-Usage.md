@@ -68,3 +68,10 @@ I wrote a [hg extension](https://gist.github.com/1366606) to aggregate commits b
 ```bash
 hg summary | spark
 ```
+
+### Silly example of random data.
+```bash
+sudo apt-get install randomize-lines
+
+spark $(echo $(seq 0 100 | rl) | tr ' ' ',')
+```
