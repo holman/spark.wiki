@@ -56,6 +56,17 @@ cat /var/log/nginx/access.log |
     tr "\n" ',' | 
     spark
 ```
+
+###Histogram of commits throughout the day by author ([@vrish88](https://github.com/vrish88))
+```bash
+git log --pretty=format:'%an: %at' --author="Bob" |
+    awk '{system("date -r "$NF" '+%H'")}' |
+    sort |
+    uniq -c |
+    ruby -e 'puts STDIN.readlines.inject(Hash[Array("00".."23").map{|x| [x,0]}]) {|h, x| h.merge(Hash[*x.split(" ").reverse])}.sort.map(&:last)' |
+    spark
+```
+
 ###Visualize your hg commit history ([@sunng87](https://github.com/sunng87))
 
 I wrote a [hg extension](https://gist.github.com/1366606) to aggregate commits by week and generate summary for spark.
