@@ -22,3 +22,8 @@ php-spark<br />
 
 spark.py<br />
 [@kennethreitz](https://github.com/kennethreitz): https://github.com/kennethreitz/spark.py
+
+### Node.js / JavsScript
+
+textspark<br />
+[@msiebuhr](https://github.com/msiebuhr/): https://github.com/msiebuhr/node-textspark
