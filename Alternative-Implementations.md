@@ -13,3 +13,8 @@ For those of you interested in trying out different implementations, have at it.
 
 spark.py<br />
 [@kennethreitz](https://github.com/kennethreitz): https://github.com/kennethreitz/spark.py
+
+### PHP
+
+php-spark<br />
+[@ranza](https://github.com/ranza): https://github.com/ranza/php-spark
