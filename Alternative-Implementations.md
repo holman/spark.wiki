@@ -9,6 +9,10 @@ For those of you interested in trying out different implementations, have at it.
 "If your graph tool doesn't look like a graph, there's something wrong with it."<br />
 [@tanoku](https://github.com/tanoku): https://gist.github.com/1368661
 
+### Haskell
+
+[Mgccl](https://github.com/Mgccl/mgccl-haskell/blob/master/random/spark.hs)
+
 ### Python
 
 spark.py<br />
