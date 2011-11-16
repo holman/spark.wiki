@@ -56,3 +56,10 @@ cat /var/log/nginx/access.log |
     tr "\n" ',' | 
     spark
 ```
+###Visualize your hg commit history ([@sunng87](https://github.com/sunng87))
+
+I wrote a [hg extension](https://gist.github.com/1366606) to aggregate commits by week and generate summary for spark.
+
+```bash
+hg summary | spark
+```
