@@ -1,11 +1,9 @@
 Got any wicked cool usage of spark up your sleeve? Drop your code snippets here.
 
 ### Number of commits in a repo, by author ([@holman](https://github.com/holman))
-```bash
+```sh
 git shortlog -s |
     cut -f1 |
-    tr "\n" ',' |
-    sed 's/ //g' |
     spark
 ```
 
@@ -16,7 +14,6 @@ ps -e |
     cut -c 16-23 | 
     sed -e "s/$/))/" -e "s/:/ + (60 * (/" -e "s/:/ + (60 *(/" | 
     bc | 
-    tr "\n" ',' | 
     spark
 ```
 
@@ -26,11 +23,10 @@ cat <file> |
     awk -vFS="" '{for(i=1;i<=NF;i++){ if($i~/[a-zA-Z]/) { w[tolower($i)]++} } }END{for(i in w) print i,w[i]}' | 
     sort |
     cut -c 3- |
-    tr "\n" ',' |
     spark
 ```
 
-###Users login time since last reboot ([@ghedamat](https://github.com/ghedamat))
+### Users' login time since last reboot ([@ghedamat](https://github.com/ghedamat))
 
 ```bash
   # get users for a specific group
@@ -44,8 +40,7 @@ cat <file> |
   spark $gr
 ```
 
-
-###Number of HTTP requests per day ([@Eyjafjallajokull](https://github.com/Eyjafjallajokull))
+### Number of HTTP requests per day ([@Eyjafjallajokull](https://github.com/Eyjafjallajokull))
 
 ```bash
 cat /var/log/nginx/access.log | 
@@ -53,11 +48,10 @@ cat /var/log/nginx/access.log |
     cut -d/ -f 1 | 
     uniq -c | 
     awk '{print $1}'| 
-    tr "\n" ',' | 
     spark
 ```
 
-###Histogram of commits throughout the day by author ([@vrish88](https://github.com/vrish88))
+### Histogram of commits throughout the day by author ([@vrish88](https://github.com/vrish88))
 ```bash
 git log --pretty=format:'%an: %at' --author="Bob" |
     awk '{system("date -r "$NF" '+%H'")}' |
@@ -67,7 +61,7 @@ git log --pretty=format:'%an: %at' --author="Bob" |
     spark
 ```
 
-###Visualize your hg commit history ([@sunng87](https://github.com/sunng87))
+### Visualize your hg commit history ([@sunng87](https://github.com/sunng87))
 
 I wrote a [hg extension](https://gist.github.com/1366606) to aggregate commits by week and generate summary for spark.
 
