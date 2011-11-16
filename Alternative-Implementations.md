@@ -13,12 +13,12 @@ For those of you interested in trying out different implementations, have at it.
 
 [Mgccl](https://github.com/Mgccl/mgccl-haskell/blob/master/random/spark.hs)
 
-### Python
-
-spark.py<br />
-[@kennethreitz](https://github.com/kennethreitz): https://github.com/kennethreitz/spark.py
-
 ### PHP
 
 php-spark<br />
 [@ranza](https://github.com/ranza): https://github.com/ranza/php-spark
+
+### Python
+
+spark.py<br />
+[@kennethreitz](https://github.com/kennethreitz): https://github.com/kennethreitz/spark.py
