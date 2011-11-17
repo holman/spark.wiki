@@ -114,3 +114,11 @@ curl -s https://twitter.com/statuses/user_timeline/15527964.rss |
     grep /description | 
     perl -nle "print \$1 if /PM2.5;[^;]+; (\d+)/"
 ```
+
+### One more git related: commits for last 2 weeks
+```bash
+for day in $(seq 14 -1 0); do
+    git log --before="${day} days" --after="$[${day}+1] days" --format=oneline |
+    wc -l
+done | spark
+```
