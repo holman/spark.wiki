@@ -107,3 +107,10 @@ puts IO.popen('spark', 'w+') {|f|
   f.read
 }
 ```
+
+### Beijing Air Quality Index, PM2.5 ([@freewizard](https://github.com/freewizard))
+```bash
+curl -s https://twitter.com/statuses/user_timeline/15527964.rss | 
+    grep /description | 
+    perl -nle "print \$1 if /PM2.5;[^;]+; (\d+)/"
+```
