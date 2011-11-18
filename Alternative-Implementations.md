@@ -9,6 +9,9 @@ For those of you interested in trying out different implementations, have at it.
 "If your graph tool doesn't look like a graph, there's something wrong with it."<br />
 [@tanoku](https://github.com/tanoku): https://gist.github.com/1368661
 
+aspark<br />
+[@antirez](https://github.com/antirez): [https://github.com/antirez/aspark](https://github.com/antirez/aspark)
+
 "I rewrote it in C, so it's faster and can work more efficiently on different data sets."<br /> 
 zx2c4: [http://git.zx2c4.com/spark/tree/spark.c](http://git.zx2c4.com/spark/tree/spark.c)
 
