@@ -12,6 +12,11 @@ For those of you interested in trying out different implementations, have at it.
 "I rewrote it in C, so it's faster and can work more efficiently on different data sets. It also uses a prettier algorithm for determining heights. Have fun"<br /> 
 [zx2c4](http://git.zx2c4.com/spark/tree/spark.c)
 
+### CoffeeScript
+
+"A coffeescript, npm-ready version of the spark shell script."
+[@ajacksified](https://github.com/ajacksified) and [@brntbeer](https://github.com/brntbeer): https://github.com/ajacksified/Clark
+
 ### Haskell
 
 - [Mgccl](https://github.com/Mgccl/mgccl-haskell/blob/master/random/spark.hs)
