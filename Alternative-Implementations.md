@@ -14,7 +14,7 @@ For those of you interested in trying out different implementations, have at it.
 
 ### CoffeeScript
 
-"A coffeescript, npm-ready version of the spark shell script."
+"A coffeescript, npm-ready version of the spark shell script."<br />
 [@ajacksified](https://github.com/ajacksified) and [@brntbeer](https://github.com/brntbeer): https://github.com/ajacksified/Clark
 
 ### Haskell
