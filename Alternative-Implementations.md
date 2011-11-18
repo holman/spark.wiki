@@ -9,8 +9,8 @@ For those of you interested in trying out different implementations, have at it.
 "If your graph tool doesn't look like a graph, there's something wrong with it."<br />
 [@tanoku](https://github.com/tanoku): https://gist.github.com/1368661
 
-"I rewrote it in C, so it's faster and can work more efficiently on different data sets. It also uses a prettier algorithm for determining heights. Have fun"<br /> 
-[zx2c4](http://git.zx2c4.com/spark/tree/spark.c)
+"I rewrote it in C, so it's faster and can work more efficiently on different data sets."<br /> 
+zx2c4: [http://git.zx2c4.com/spark/tree/spark.c](http://git.zx2c4.com/spark/tree/spark.c)
 
 ### CoffeeScript
 
@@ -19,12 +19,19 @@ For those of you interested in trying out different implementations, have at it.
 
 ### Haskell
 
-- [Mgccl](https://github.com/Mgccl/mgccl-haskell/blob/master/random/spark.hs)
-- [ocharles](https://gist.github.com/1367709)
+spark.hs<br />
+[@Mgccl](https://github.com/Mgccl): [https://github.com/Mgccl/mgccl-haskell/blob/master/random/spark.hs](https://github.com/Mgccl/mgccl-haskell/blob/master/random/spark.hs)
 
-### Javascript
+ocharles' gist<br />
+[@ocharles](https://github.com/ocharles): [ocharles](https://gist.github.com/1367709)
 
-[Louis](http://sandbox.kidstrythisathome.com/louis/) ("A javascript based data convertor to make text-like sparklines using the braille unicode block.")
+### Java
+[java-spark](https://github.com/ystein/java-spark)
+
+### JavaScript
+
+"A javascript based data convertor to make text-like sparklines using the braille unicode block."<br />
+[Louis](http://sandbox.kidstrythisathome.com/louis/)
 
 ### PHP
 
@@ -50,6 +57,3 @@ textspark<br />
 ### Ruby
 
 [jcromartie](https://gist.github.com/1367091)
-
-### Java
-[java-spark](https://github.com/ystein/java-spark)
