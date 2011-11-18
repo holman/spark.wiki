@@ -33,6 +33,9 @@ ocharles' gist<br />
 "A javascript based data convertor to make text-like sparklines using the braille unicode block."<br />
 [Louis](http://sandbox.kidstrythisathome.com/louis/)
 
+textspark<br />
+[@msiebuhr](https://github.com/msiebuhr/): https://github.com/msiebuhr/node-textspark
+
 ### PHP
 
 php-spark<br />
@@ -48,11 +51,6 @@ spark.py<br />
 [@kennethreitz](https://github.com/kennethreitz): https://github.com/kennethreitz/spark.py
 
 [rogerallen](https://gist.github.com/1368454) (based on [yycom](https://gist.github.com/1366875))
-
-### Node.js / JavsScript
-
-textspark<br />
-[@msiebuhr](https://github.com/msiebuhr/): https://github.com/msiebuhr/node-textspark
 
 ### Ruby
 
