@@ -122,3 +122,10 @@ for day in $(seq 14 -1 0); do
     wc -l
 done | spark
 ```
+
+###Visualize filesize inside a directory([@lemen](https://github.com/lemen))
+```bash
+    du -BM * | 
+    cut -dM -f1 | 
+    spark
+```
