@@ -41,7 +41,7 @@ textspark<br />
 
 ### Lisp
 
-A simple spark in common-lisp by @sunng87<br />
+A simple spark in common-lisp by [@sunng87](https://github.com/sunng87)<br />
 [clspark](https://gist.github.com/1375401)
 
 ### PHP
