@@ -39,6 +39,11 @@ ocharles' gist<br />
 textspark<br />
 [@msiebuhr](https://github.com/msiebuhr/): https://github.com/msiebuhr/node-textspark
 
+### Lisp
+
+A simple spark in common-lisp by @sunng87<br />
+[clspark](https://gist.github.com/1375401)
+
 ### PHP
 
 php-spark<br />
