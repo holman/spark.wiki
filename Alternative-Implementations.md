@@ -55,11 +55,14 @@ php-spark<br />
 
 ### Python
 
-spark.py<br />
-[@kennethreitz](https://github.com/kennethreitz): https://github.com/kennethreitz/spark.py
+[kennethreitz/spark.py - GitHub](https://github.com/kennethreitz/spark.py)
 
 [rogerallen](https://gist.github.com/1368454) (based on [yycom](https://gist.github.com/1366875))
+
+[TextExpander sparkline snippet - All this](http://www.leancrew.com/all-this/2011/05/textexpander-sparkline-snippet/)
 
 ### Ruby
 
 [jcromartie](https://gist.github.com/1367091)
+
+[sparklinesquik — Gist](https://gist.github.com/1366225) by [@Lri](https://github.com/Lri)
