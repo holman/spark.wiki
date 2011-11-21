@@ -20,6 +20,11 @@ zx2c4: [http://git.zx2c4.com/spark/tree/spark.c](http://git.zx2c4.com/spark/tree
 "A coffeescript, npm-ready version of the spark shell script."<br />
 [@ajacksified](https://github.com/ajacksified) and [@brntbeer](https://github.com/brntbeer): https://github.com/ajacksified/Clark
 
+### Groovy
+
+Including a script to always remotely run the last version from master
+[@fix](https://github.com/fix): https://github.com/fix/groovy-spark
+
 ### Haskell
 
 spark.hs<br />
