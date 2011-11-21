@@ -59,7 +59,7 @@ php-spark<br />
 
 [rogerallen](https://gist.github.com/1368454) (based on [yycom](https://gist.github.com/1366875))
 
-[TextExpander sparkline snippet - All this](http://www.leancrew.com/all-this/2011/05/textexpander-sparkline-snippet/)
+[TextExpander sparkline snippet](http://www.leancrew.com/all-this/2011/05/textexpander-sparkline-snippet/)
 
 ### Ruby
 
