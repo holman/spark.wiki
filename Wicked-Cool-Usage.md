@@ -76,7 +76,7 @@ sudo apt-get install randomize-lines
 spark $(echo $(seq 0 100 | rl) | tr ' ' ',')
 ```
 
-### Print a git participation graph of last 52 weeks like in github ([@shurizzle](https://github.com/secondplanet))
+### Print a git participation graph of last 52 weeks like in github ([@shurizzle](https://github.com/shurizzle))
 ```ruby
 #!/usr/bin/env ruby
 
