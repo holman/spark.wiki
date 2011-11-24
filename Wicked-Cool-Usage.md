@@ -137,7 +137,7 @@ spark 1 18 9 4 10 | lolcat -p 0.5 # Colored graph
 spark 1 18 9 4 10 | lolcat -a # Animated rainbow graph
 ```
 
-###Visualize users created by week on a rails project
+###Visualize users created by week on a rails project [Caleb Thompson](https://github.com/calebthompson)
 ```bash
     bundle exec rails r "User.all.group_by{|u| u.created_at.strftime('%W')}.sort.each{|w,u| puts u.count}" |
     spark
