@@ -53,6 +53,10 @@ textspark<br />
 A simple spark in common-lisp by [@sunng87](https://github.com/sunng87)<br />
 [clspark](https://gist.github.com/1375401)
 
+### Perl
+
+Quick spark like utility in perl [splark](https://gist.github.com/1395198)
+
 ### PHP
 
 php-spark<br />
