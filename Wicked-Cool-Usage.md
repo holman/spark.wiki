@@ -71,9 +71,7 @@ hg summary | spark
 
 ### Silly example of random data.
 ```bash
-sudo apt-get install randomize-lines
-
-spark $(echo $(seq 0 100 | rl) | tr ' ' ',')
+seq 0 100 | sort -R | spark
 ```
 
 ### Print a git participation graph of last 52 weeks like in github ([@shurizzle](https://github.com/shurizzle))
