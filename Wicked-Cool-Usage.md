@@ -164,4 +164,5 @@ spark 1 18 9 4 10 | lolcat -a # Animated rainbow graph
      fi
 
      echo $_linkSparked
+   fi
 ```
