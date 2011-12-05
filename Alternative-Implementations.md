@@ -79,3 +79,7 @@ php-spark<br />
 [jcromartie](https://gist.github.com/1367091)
 
 [sparklinesquik — Gist](https://gist.github.com/1366225) by [@Lri](https://github.com/Lri)
+
+### Scala
+
+[spakle](https://github.com/softprops/spakle/blob/master/library/src/main/scala/spakle.scala) "sparkle in New York speak" by [@softprops](https://github.com/softprops)
