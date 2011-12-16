@@ -166,3 +166,9 @@ spark 1 18 9 4 10 | lolcat -a # Animated rainbow graph
      echo $_linkSparked
    fi
 ```
+
+### Load average ([@tsujigiri](https://github.com/tsujigiri))
+
+```bash
+echo "$(cat /proc/loadavg | cut -d ' ' -f 1-3) $(egrep -c '^processor' /proc/cpuinfo)00" | sed 's/\(0\.\|0\.0\|\.\)//g' | spark | cut -c -9
+```
