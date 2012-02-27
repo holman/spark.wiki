@@ -177,11 +177,11 @@ echo "$(cat /proc/loadavg | cut -d ' ' -f 1-3) $(egrep -c '^processor' /proc/cpu
 
 ```bash
 total=$(grep 'MemTotal' /proc/meminfo | egrep -o '[0-9]+')
-used=0
+not_apps=0
 for mem in $(egrep '(MemFree|Buffers|Cached|Slab|PageTables|SwapCached)' /proc/meminfo | egrep -o '[0-9]+'); do
-  used=$((used+mem))
+  not_apps=$((not_apps+mem))
 done
-spark $used $total 0 | tail -n 1 | cut -b 1-3
+spark $((total-not_apps)) $total 0 | tail -n 1 | cut -b 1-3
 ```
 
 ###Current SVN status in your prompt ([Evan Powell](https://github.com/epowell))
