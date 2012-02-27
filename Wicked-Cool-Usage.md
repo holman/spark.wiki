@@ -170,7 +170,18 @@ spark 1 18 9 4 10 | lolcat -a # Animated rainbow graph
 ### Load average ([@tsujigiri](https://github.com/tsujigiri))
 
 ```bash
-echo "$(cat /proc/loadavg | cut -d ' ' -f 1-3) $(egrep -c '^processor' /proc/cpuinfo)00" | sed 's/\(0\.\|0\.0\|\.\)//g' | spark | cut -c -9
+echo "$(cat /proc/loadavg | cut -d ' ' -f 1-3) $(egrep -c '^processor' /proc/cpuinfo)00 0" | sed 's/\(0\.\|0\.0\|\.\)//g' | spark | tail -n 1 | cut -b 1-9
+```
+
+### Memory usage ([@tsujigiri](https://github.com/tsujigiri))
+
+```bash
+total=$(grep 'MemTotal' /proc/meminfo | egrep -o '[0-9]+')
+used=0
+for mem in $(egrep '(MemFree|Buffers|Cached|Slab|PageTables|SwapCached)' /proc/meminfo | egrep -o '[0-9]+'); do
+  used=$((used+mem))
+done
+spark $used $total 0 | tail -n 1 | cut -b 1-3
 ```
 
 ###Current SVN status in your prompt ([Evan Powell](https://github.com/epowell))
