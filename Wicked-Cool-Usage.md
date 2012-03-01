@@ -199,3 +199,6 @@ fi
 ```bash
 PS1 = '<your_prompt_here>`svnstatgraph.sh`\$'
 ```
+
+### Visualize ping times
+```ping -c 10 google.com | tee >(grep "bytes from" | cut -d " " -f 8 | cut -d "=" -f 2 | spark)```
