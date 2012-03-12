@@ -39,6 +39,7 @@ ocharles' gist<br />
 
 ### Java
 [java-spark](https://github.com/ystein/java-spark)
+[jspark](https://github.com/RichardWarburton/jspark)
 
 ### JavaScript
 
