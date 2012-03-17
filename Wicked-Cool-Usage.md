@@ -202,3 +202,6 @@ PS1 = '<your_prompt_here>`svnstatgraph.sh`\$'
 
 ### Visualize ping times ([@jnovinger](https://github.com/jnovinger))
 ```ping -c 10 google.com | tee >(grep "bytes from" | cut -d " " -f 8 | cut -d "=" -f 2 | spark)```
+
+### Show stats of commits per day by given author ([@kstep](https://github.com/kstep))
+```git log --author="Author Name" --format=format:%ad --date=short | uniq -c | awk '{print $1}' | spark```
