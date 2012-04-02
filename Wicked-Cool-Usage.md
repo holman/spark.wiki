@@ -121,6 +121,14 @@ for day in $(seq 14 -1 0); do
 done | spark
 ```
 
+### (Based on above) Git commits over the last 8 hours for a given author (~ today's activity) ([@trisweb](https://github.com/trisweb))
+```sh
+for hour in $(seq 8 -1 0); do 
+    git log --author "Author Name" --before="${hour} hours" --after="$[${hour}+1] hours" --format=oneline | 
+    wc -l;
+done | spark
+```
+
 ###Visualize filesize inside a directory([@lemen](https://github.com/lemen))
 ```bash
     du -BM * | 
