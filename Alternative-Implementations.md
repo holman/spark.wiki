@@ -54,6 +54,10 @@ textspark<br />
 A simple spark in common-lisp by [@sunng87](https://github.com/sunng87)<br />
 [clspark](https://gist.github.com/1375401)
 
+### Perl
+
+[parks](https://gist.github.com/2555345)
+
 ### PHP
 
 php-spark<br />
@@ -70,10 +74,6 @@ php-spark<br />
 [rogerallen](https://gist.github.com/1368454) (based on [yycom](https://gist.github.com/1366875))
 
 [TextExpander sparkline snippet](http://www.leancrew.com/all-this/2011/05/textexpander-sparkline-snippet/)
-
-### Perl
-
-[parks](https://gist.github.com/2555345)
 
 ### Ruby
 
