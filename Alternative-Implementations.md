@@ -71,6 +71,10 @@ php-spark<br />
 
 [TextExpander sparkline snippet](http://www.leancrew.com/all-this/2011/05/textexpander-sparkline-snippet/)
 
+### Perl
+
+[parks](https://gist.github.com/2555345)
+
 ### Ruby
 
 [jcromartie](https://gist.github.com/1367091)
