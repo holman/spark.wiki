@@ -29,6 +29,8 @@ https://gist.github.com/1393845
 Including a script to always remotely run the last version from master
 [@fix](https://github.com/fix): https://github.com/fix/groovy-spark
 
+[Sparky](https://github.com/arturoherrero/sparky)
+
 ### Haskell
 
 spark.hs<br />
