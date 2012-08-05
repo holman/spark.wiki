@@ -24,6 +24,10 @@ zx2c4: [http://git.zx2c4.com/spark/tree/spark.c](http://git.zx2c4.com/spark/tree
 [@afriggeri](https://github.com/afriggeri/)
 https://gist.github.com/1393845
 
+### Go
+
+[gospark](https://github.com/twm/gospark)
+
 ### Groovy
 
 Including a script to always remotely run the last version from master
