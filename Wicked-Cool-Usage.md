@@ -208,6 +208,27 @@ fi
 PS1 = '<your_prompt_here>`svnstatgraph.sh`\$'
 ```
 
+
+### Visualize bubble sort ([@onesuper](https://github.com/onesuper))
+```
+#!/bin/bash
+
+array=(4 3 2 5 1)
+arrayLen=${#array[@]}
+
+for ((j=0; j<$arrayLen-1; j++)); do
+    for ((i=0; i<$arrayLen-$j-1; i++)); do
+        if [ "${array[$i]}" -gt "${array[$i+1]}" ]; then
+            temp=${array[$i]}
+            array[$i]=${array[$i+1]}
+            array[$i+1]=$temp
+        fi
+        spark ${array[@]}
+    done
+    echo '---------------------'
+done
+```
+
 ### Visualize ping times ([@jnovinger](https://github.com/jnovinger))
 ```ping -c 10 google.com | tee >(grep "bytes from" | cut -d " " -f 8 | cut -d "=" -f 2 | spark)```
 
