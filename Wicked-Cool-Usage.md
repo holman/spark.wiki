@@ -181,6 +181,14 @@ spark 1 18 9 4 10 | lolcat -a # Animated rainbow graph
 echo "$(cat /proc/loadavg | cut -d ' ' -f 1-3) $(egrep -c '^processor' /proc/cpuinfo)00 0" | sed 's/\(0\.\|0\.0\|\.\)//g' | spark | tail -n 1 | cut -b 1-9
 ```
 
+### Load history from `atop`
+
+```
+atop -P CPL -b 16:00 -e 18:00 -r /var/log/atop/atop_20130215 | 
+   grep -v SEP | 
+   awk '{print $8}' | 
+   spark
+```
 ### Memory usage ([@tsujigiri](https://github.com/tsujigiri))
 
 ```bash
