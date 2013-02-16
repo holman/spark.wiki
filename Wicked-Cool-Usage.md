@@ -7,6 +7,16 @@ git shortlog -s |
     spark
 ```
 
+### Number of commits in a repo, by author, over time plus consistent scaling ([@kablamo](https://github.com/kablamo))
+
+Usually you cannot compare spark graphs because the scale not consistent between any two graphs.  [git-spark](https://github.com/kablamo/git-spark) solves this problem with its --scale option.
+
+        git spark --days 14 Stegosaurus
+        Commits by Stegosaurus over the last 14 days
+        total: 95   avg: 7   max: 23
+        10 15 6 23 5 0 0 1 15 0 17 3 0 0
+        ▄▅▂█▂▁▁▁▅▁▆▁▁▁
+
 ### Total run time of processes ([@daveycrockett](https://github.com/daveycrockett))
 ```bash
 ps -e | 
