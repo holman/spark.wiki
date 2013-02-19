@@ -63,7 +63,10 @@ A simple spark in common-lisp by [@sunng87](https://github.com/sunng87)<br />
 ### Perl
 
 [parks](https://gist.github.com/2555345)
-[vspark](https://github.com/LuRsT/vspark), but with horizontal bars (prints in vertical)
+
+[vspark](https://github.com/LuRsT/vspark): spark but with horizontal bars (prints in vertical)
+
+[Bar](https://github.com/LuRsT/Bar): spark but using regex to display the bar(s)
 
 ### PHP
 
