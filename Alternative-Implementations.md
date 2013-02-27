@@ -68,6 +68,10 @@ A simple spark in common-lisp by [@sunng87](https://github.com/sunng87)<br />
 
 [Bar](https://github.com/LuRsT/Bar): spark but using regex to display the bar(s)
 
+[Term::Spark](https://github.com/LuRsT/Term-Spark): Spark functionality as a Perl Package
+
+[Term::Vspark](https://github.com/LuRsT/Term-Vspark): [vspark](https://github.com/LuRsT/vspark) functionality as a Perl Package
+
 ### PHP
 
 php-spark<br />
