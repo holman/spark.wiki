@@ -256,6 +256,9 @@ Or perhaps
 ### Show stats of commits per day by given author ([@kstep](https://github.com/kstep))
 ```git log --author="Author Name" --format=format:%ad --date=short | uniq -c | awk '{print $1}' | spark```
 
+### Disk file usage ([@gfelisberto](https://twitter.com/gfelisberto))
+```df -P -x devtmpfs -x tmpfs | grep dev | awk '{print $5}' | sed s'/.$//' | spark```
+
 ### Weather via http://openweathermap.org ([@leoboiko](https://github.com/leoboiko))
 
 ```bash
