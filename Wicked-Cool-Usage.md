@@ -117,6 +117,7 @@ puts IO.popen('spark', 'w+') {|f|
 ```
 
 ### Beijing Air Quality Index, PM2.5 ([@freewizard](https://github.com/freewizard), updated by [@djbender](https://github.com/djbender))
+#### Note: No longer working because the twitter v1 API is no longer active.
 ```bash
 curl -s https://api.twitter.com/1/statuses/user_timeline.rss?screen_name=beijingair | 
     grep /description | 
