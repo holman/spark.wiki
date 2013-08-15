@@ -260,7 +260,7 @@ Or perhaps
 ### Disk file usage ([@gfelisberto](https://twitter.com/gfelisberto))
 ```df -P -x devtmpfs -x tmpfs | grep dev | awk '{print $5}' | sed s'/.$//' | spark```
 
-### Hourly wind speed data from an NOAA buoy, by author ([@efg34])
+### Hourly wind speed data from an NOAA buoy, by author ([@efg34](https://github.com/efg34))
 ```curl -s http://www.ndbc.noaa.gov/station_page.php?station=wpow1 | grep "<tr bgcolor=\"#f" | awk -F\<td\> '{print $6}' | cut -c -5 | spark```
 
 ### Weather via http://openweathermap.org ([@leoboiko](https://github.com/leoboiko))
