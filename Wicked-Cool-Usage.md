@@ -1,5 +1,14 @@
 Got any wicked cool usage of spark up your sleeve? Drop your code snippets here.
 
+### Record how much time you spend on daily practice (guitar, rock climbing, etc)
+
+Add this script to your `$PATH`: https://gist.github.com/dbalatero/6443380
+
+```sh
+practice record 120   # 2 hours, today
+practice | spark   # dump out graph
+```
+
 ### Number of commits in a repo, by author ([@holman](https://github.com/holman))
 ```sh
 git shortlog -s |
