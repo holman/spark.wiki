@@ -1,6 +1,6 @@
 Got any wicked cool usage of spark up your sleeve? Drop your code snippets here.
 
-### Record how much time you spend on daily practice (guitar, rock climbing, etc)
+### Record how much time you spend on daily practice (guitar, etc) ([@dbalatero](https://github.com/dbalatero))
 
 Add this script to your `$PATH`: https://gist.github.com/dbalatero/6443380
 
