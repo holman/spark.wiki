@@ -65,6 +65,8 @@ textspark<br />
 A simple spark in common-lisp by [@sunng87](https://github.com/sunng87)<br />
 [clspark](https://gist.github.com/1375401)
 
+[cl-spark](https://github.com/tkych/cl-spark): common-lisp implementation of spark and [@LuRst](https://github.com/LuRsT)'s [vspark](https://github.com/LuRsT/vspark) with little extension.
+
 ### Perl
 
 [parks](https://gist.github.com/2555345)
