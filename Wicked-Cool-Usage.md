@@ -1,9 +1,10 @@
 Got any wicked cool usage of spark up your sleeve? Drop your code snippets here.
 ### Display stock data for S&P 500 ([@arawde](https://github.com/arawde))
-You can replace ^GPSC with other symbols (GOOG, etc) and it should work the same
+You can replace ^GPSC with other symbols (GOOG, etc) and it should work the same. -A 31 gets one month after given date. Dividing field 5 by varying numbers scales the graph to more readable form.
 ```sh
 curl http://www.optiontradingtips.com/resources/historical-data/sp500/%5EGSPC.TXT |
-    awk -F' ' '{print $5/100}' |
+    grep "20100331" -A  31 |
+    awk -F' ' '{print $5/20}' |
     spark
 ```
 ### Record how much time you spend on daily practice (guitar, etc) ([@dbalatero](https://github.com/dbalatero))
