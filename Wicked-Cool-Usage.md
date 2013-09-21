@@ -1,5 +1,11 @@
 Got any wicked cool usage of spark up your sleeve? Drop your code snippets here.
-
+### Display stock data for S&P 500 ([@arawde](https://github.com/arawde))
+You can replace ^GPSC with other symbols (GOOG, etc) and it should work the same
+```sh
+curl http://www.optiontradingtips.com/resources/historical-data/sp500/%5EGSPC.TXT |
+    awk -F' ' '{print $5/100}' |
+    spark
+```
 ### Record how much time you spend on daily practice (guitar, etc) ([@dbalatero](https://github.com/dbalatero))
 
 Add this script to your `$PATH`: https://gist.github.com/dbalatero/6443380
