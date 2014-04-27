@@ -326,3 +326,15 @@ function sine_wave() {
 	echo
 }
 ```
+
+### UptimeRobot response time ([@dlc](https://github.com/dlc))
+```bash
+$ curl -sS "http://api.uptimerobot.com/getMonitors?apiKey=${UPTIMEROBOT_TOKEN}&format=xml&responseTimes=1&monitors=${MON_ID}" | \
+  xmllint --xpath '//responsetime/@value' - | \
+  tr -c '0-9 ' "\n" | \
+  grep -v "^$" | \
+  head -n $COLUMNS | \
+  spark 
+▃▇▁▂▄▃▂▂▅▁▂█▃▂▃▃▃▁▂▂▃▂▅▁▁▁▃▂▁▃▂▁▄▁▁▃▂▆▁▃▃▃▁▁▃▁▁▂▄▅▅▄▂▂▃▁▄▂▃▁
+
+```
