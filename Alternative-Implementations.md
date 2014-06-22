@@ -79,11 +79,6 @@ A simple spark in common-lisp by [@sunng87](https://github.com/sunng87)<br />
 
 [Term::Vspark](https://github.com/LuRsT/Term-Vspark): [vspark](https://github.com/LuRsT/vspark) functionality as a Perl Package
 
-### PHP
-
-php-spark<br />
-[@ranza](https://github.com/ranza): https://github.com/ranza/php-spark
-
 ### Powershell
 
 [jodrellblank](http://pastie.org/2867807)
