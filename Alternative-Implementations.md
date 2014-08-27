@@ -54,6 +54,8 @@ ocharles' gist<br />
 
 ### JavaScript
 
+[sparkly](https://github.com/sindresorhus/sparkly) - Generate sparklines in Node.js or the browser.
+
 "A javascript based data convertor to make text-like sparklines using the braille unicode block."<br />
 [Louis](http://sandbox.kidstrythisathome.com/louis/)
 
