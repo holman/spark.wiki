@@ -29,6 +29,10 @@ zx2c4: [http://git.zx2c4.com/spark/tree/spark.c](http://git.zx2c4.com/spark/tree
 [@afriggeri](https://github.com/afriggeri/)
 https://gist.github.com/1393845
 
+### Fish shell
+
+[Shark](https://github.com/bucaran/shark). A simple and more readable version in the user-friendly [Fish shell](http://fishshell.com/).
+  
 ### Go
 
 [gospark](https://github.com/twm/gospark)
