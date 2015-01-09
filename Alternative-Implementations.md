@@ -31,7 +31,7 @@ https://gist.github.com/1393845
 
 ### Fish shell
 
-[Shark](https://github.com/bucaran/shark). A simple and more readable version in the user-friendly [Fish shell](http://fishshell.com/).
+[Shark](https://github.com/bucaran/shark). A simple and readable version in the user-friendly [Fish shell](http://fishshell.com/).
   
 ### Go
 
