@@ -1,4 +1,13 @@
 Got any wicked cool usage of spark up your sleeve? Drop your code snippets here.
+### Display precipitation data for the next hour from [forecast.io](http://forecast.io)
+
+This requires an [API Key for forecast.io](http://developer.forecast.io), as well as `jq` and `whereami` (`brew install jq whereami`).
+
+```sh
+curl -Ss https://api.forecast.io/forecast/$FORECAST_API_KEY/$(whereami) | jq ".minutely.data[].precipIntensity * 1000" | spark
+▅▇█▆▄▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+```
+
 ### Display stock data for S&P 500 ([@arawde](https://github.com/arawde))
 You can replace ^GPSC with other symbols (GOOG, etc) and it should work the same. -A 31 gets one month after given date. Dividing field 5 by varying numbers scales the graph to more readable form.
 ```sh
