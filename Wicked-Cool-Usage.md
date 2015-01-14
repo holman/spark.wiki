@@ -4,7 +4,9 @@ Got any wicked cool usage of spark up your sleeve? Drop your code snippets here.
 This requires an [API Key for forecast.io](http://developer.forecast.io), as well as `jq` and `whereami` (`brew install jq whereami`).
 
 ```sh
-curl -Ss https://api.forecast.io/forecast/$FORECAST_API_KEY/$(whereami) | jq ".minutely.data[].precipIntensity * 1000" | spark
+curl -Ss https://api.forecast.io/forecast/$FORECAST_API_KEY/$(whereami) |
+    jq ".minutely.data[].precipIntensity * 1000" |
+    spark
 ▅▇█▆▄▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
 ```
 
