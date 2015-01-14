@@ -1,5 +1,5 @@
 Got any wicked cool usage of spark up your sleeve? Drop your code snippets here.
-### Display precipitation data from [forecast.io](http://forecast.io) (@davidcelis)
+### Display precipitation data from [forecast.io](http://forecast.io) ([@davidcelis](https://github.com/davidcelis/))
 
 Show the intensity of oncoming precipitation for the next hour. This requires an [API Key for forecast.io](http://developer.forecast.io), as well as `jq` and `whereami` (`brew install jq whereami`).
 
