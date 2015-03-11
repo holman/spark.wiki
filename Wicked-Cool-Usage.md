@@ -167,6 +167,12 @@ for hour in $(seq 8 -1 0); do
 done | spark
 ```
 
+### Changes in LOC per Git commit ([@eush77](https://github.com/eush77))
+
+```sh
+git log --stat |ack '^ \d' |cut -f5,7 -d' ' |tr ' ' '+' |bc |tac |spark
+```
+
 ###Visualize filesize inside a directory([@lemen](https://github.com/lemen))
 ```bash
     du -BM * | 
