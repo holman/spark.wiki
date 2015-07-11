@@ -287,6 +287,10 @@ done
 Or perhaps
 ```ping -c 10 google.com | tee >(grep -oP 'time=\K\S*' | spark)```
 
+### Show ping times to a bunch of hosts with [fping](https://github.com/schweikert/fping) ([@joshuar](https://github.com/joshuar))
+
+```fping -C 5 -q google.com gmail.google.com drive.google.com plus.google.com 2>&1 | awk '{print int($3)}' | xargs spark```
+
 ### Show stats of commits per day by given author ([@kstep](https://github.com/kstep))
 ```git log --author="Author Name" --format=format:%ad --date=short | uniq -c | awk '{print $1}' | spark```
 
