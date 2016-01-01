@@ -1,6 +1,6 @@
 Got any wicked cool usage of spark up your sleeve? Drop your code snippets here.
 
-### Add a sparkline "header" to your terminal
+### Add a sparkline "header" to your terminal ([@jaybosamiya](https://github.com/jaybosamiya/))
 
 Shows a random sparkline at the top of your terminal each time you clear. Use the `lolcat` version if you want a rainbow coloured line
 
