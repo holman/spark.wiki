@@ -21,7 +21,7 @@ curl -Ss https://api.forecast.io/forecast/$FORECAST_API_KEY/$(whereami) |
 ```
 
 ### Display stock data for S&P 500 ([@arawde](https://github.com/arawde))
-You can replace ^GPSC with other symbols (GOOG, etc) and it should work the same. -A 31 gets one month after given date. Dividing field 5 by varying numbers scales the graph to more readable form.
+You can replace ^GPSC with other symbols (GOOG, etc), and it should work the same. -A 31 gets one month after given date. Dividing field 5 by varying numbers scales the graph to more readable form.
 ```sh
 curl http://www.optiontradingtips.com/resources/historical-data/sp500/%5EGSPC.TXT --silent |
     grep "20100331" -A  31 |
@@ -46,7 +46,7 @@ git shortlog -s |
 
 ### Number of commits in a repo, by author, over time plus consistent scaling ([@kablamo](https://github.com/kablamo))
 
-Usually you cannot compare spark graphs because the scale not consistent between any two graphs.  [git-spark](https://github.com/kablamo/git-spark) solves this problem with its --scale option.
+Usually, you cannot compare spark graphs, because the scale not consistent between any two graphs.  [git-spark](https://github.com/kablamo/git-spark) solves this problem with its --scale option.
 
         git spark --days 14 Stegosaurus
         Commits by Stegosaurus over the last 14 days
@@ -121,7 +121,7 @@ hg summary | spark
 seq 0 100 | sort -R | spark
 ```
 
-### Print a git participation graph of last 52 weeks like in github ([@shurizzle](https://github.com/shurizzle))
+### Print a Git participation graph of last 52 weeks like in GitHub ([@shurizzle](https://github.com/shurizzle))
 ```ruby
 #!/usr/bin/env ruby
 
@@ -154,14 +154,14 @@ puts IO.popen('spark', 'w+') {|f|
 ```
 
 ### Beijing Air Quality Index, PM2.5 ([@freewizard](https://github.com/freewizard), updated by [@djbender](https://github.com/djbender))
-#### Note: No longer working because the twitter v1 API is no longer active.
+#### Note: No longer working, because the Twitter v1 API is no longer active.
 ```bash
 curl -s https://api.twitter.com/1/statuses/user_timeline.rss?screen_name=beijingair | 
     grep /description | 
     perl -nle "print \$1 if /PM2.5;[^;]+; (\d+)/" | spark
 ```
 
-### One more git related: commits for last 2 weeks
+### One more Git related: commits for last 2 weeks
 ```bash
 for day in $(seq 14 -1 0); do
     git log --before="${day} days" --after="$[${day}+1] days" --format=oneline |
@@ -183,7 +183,7 @@ done | spark
 git log --stat |ack '^ \d' |cut -f5,7 -d' ' |tr ' ' '+' |bc |tac |spark
 ```
 
-###Visualize filesize inside a directory([@lemen](https://github.com/lemen))
+### Visualize filesize inside a directory([@lemen](https://github.com/lemen))
 ```bash
     du -BM * | 
     cut -dM -f1 | 
@@ -197,13 +197,13 @@ spark 1 18 9 4 10 | lolcat -p 0.5 # Colored graph
 spark 1 18 9 4 10 | lolcat -a # Animated rainbow graph
 ```
 
-###Visualize users created by week on a rails project [Caleb Thompson](https://github.com/calebthompson)
+### Visualize users created by week on a rails project [Caleb Thompson](https://github.com/calebthompson)
 ```bash
     bundle exec rails r "User.all.group_by{|u| u.created_at.strftime('%W')}.sort.each{|w,u| puts u.count}" |
     spark
 ```
 
-###WiFi link quality ([@cryptix](https://github.com/cryptix))
+### WiFi link quality ([@cryptix](https://github.com/cryptix))
 ```bash
    if [ $(ifconfig wlan0 | grep UP | wc -l) -eq 1 ]
    then
@@ -254,7 +254,7 @@ done
 spark $((total-not_apps)) $total 0 | tail -n 1 | cut -b 1-3
 ```
 
-###Current SVN status in your prompt ([Evan Powell](https://github.com/epowell))
+### Current SVN status in your prompt ([Evan Powell](https://github.com/epowell))
 svnstatgraph.sh:
 ```bash
 if [ -d .svn ]; then
@@ -341,7 +341,7 @@ curl -s -H 'Content-type: application/json' https://www.zabbix.org/zabbix/api_js
 ▃▄▃▂▃▂▁▁▃▃▂▂▂▁▂▁▄▂▄▄▃▁▂▂▂▂█▇▅▃▂▂▃▂▃▂▁▁▁▅▅▆▄▂▁▁▂▄▄▂▄▂▁▁▃▁▂▂▁▁
 ```
 
-### a moving wave through the terminal ([@lemen](https://github.com/lemen))
+### A moving wave through the terminal ([@lemen](https://github.com/lemen))
 
 ```bash
 function sine_wave() {
