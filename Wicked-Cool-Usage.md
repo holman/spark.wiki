@@ -28,7 +28,7 @@ curl http://www.optiontradingtips.com/resources/historical-data/sp500/%5EGSPC.TX
     awk -F' ' '{print $5/20}' |
     spark
 ```
-### Record how much time you spend on daily practice (guitar, etc) ([@dbalatero](https://github.com/dbalatero))
+### Record how much time you spend on daily practice (guitar, etc.) ([@dbalatero](https://github.com/dbalatero))
 
 Add this script to your `$PATH`: https://gist.github.com/dbalatero/6443380
 
@@ -116,7 +116,7 @@ I wrote a [hg extension](https://gist.github.com/1366606) to aggregate commits b
 hg summary | spark
 ```
 
-### Silly example of random data.
+### Silly example of random data
 ```bash
 seq 0 100 | sort -R | spark
 ```
