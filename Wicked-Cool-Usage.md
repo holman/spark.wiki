@@ -390,3 +390,11 @@ $ keen average \
   --spark | spark
 ▁▂▂▂▂▂▂▂▁▁▁▂▂▂▂▄▄▂▂▄▄▂▂▄▆█████
 ```
+
+### Real-time graph of values in a logfile
+for i in $(seq 1 80); do
+        cat logfile | spark | tr -d "\n"
+        echo -ne "\r"
+        sleep 1
+        done
+        echo
