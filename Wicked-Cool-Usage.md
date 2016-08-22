@@ -391,7 +391,7 @@ $ keen average \
 ▁▂▂▂▂▂▂▂▁▁▁▂▂▂▂▄▄▂▂▄▄▂▂▄▆█████
 ```
 
-### Echo \r to show a spark line updating on one line.
+### Echo \r to show a spark line updating on one line.([@iandow)](https://github.com/iandow)
 ```
 for i in $(seq 1 80); do
         cat logfile | spark | tr -d "\n"
