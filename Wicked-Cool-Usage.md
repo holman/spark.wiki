@@ -391,10 +391,12 @@ $ keen average \
 ▁▂▂▂▂▂▂▂▁▁▁▂▂▂▂▄▄▂▂▄▄▂▂▄▆█████
 ```
 
-### Real-time graph of values in a logfile
+### Echo \r to show a spark line updating on one line.
+```
 for i in $(seq 1 80); do
         cat logfile | spark | tr -d "\n"
         echo -ne "\r"
         sleep 1
         done
         echo
+```
