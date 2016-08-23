@@ -397,11 +397,10 @@ Save this script as scroll.sh and invoke with `./scroll.sh datafile`.
 ```
 #!/bin/bash
 while true; do
-        for ((i=1;i<=`tput cols`;i++)); do echo -n ""; done
-        echo -ne "\r"
-        tail -n $(tput cols) $1 | spark | tr -d "\n"
-        #awk -v i="$(expr `cat here | wc -l` / $(tput cols) + 1)" 'NR % i == 0' $1 | spark | tr -d "\n"
-        echo -ne "\r"
-        sleep 1
+    printf "%${COLUMNS}s"
+    echo -ne "\r"
+    tail -n $(tput cols) $1 | spark | tr -d "\n"
+    echo -ne "\r"
+    sleep 1
 done
 ```
