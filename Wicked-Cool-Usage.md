@@ -391,12 +391,15 @@ $ keen average \
 ▁▂▂▂▂▂▂▂▁▁▁▂▂▂▂▄▄▂▂▄▄▂▂▄▆█████
 ```
 
-### Echo \r to show a spark line updating on one line.([@iandow)](https://github.com/iandow)
+### Visualize streaming data with a scrolling spark line.([@iandow)](https://github.com/iandow)
+Save this script as scroll.sh and invoke with `./scroll.sh datafile`.
+
 ```
-for i in $(seq 1 80); do
-        cat logfile | spark | tr -d "\n"
+#!/bin/bash
+while true; do
+        tail -n $(tput cols) $1 | spark | tr -d "\n"
+        #awk -v i="$(expr `cat here | wc -l` / $(tput cols) + 1)" 'NR % i == 0' $1 | spark | tr -d "\n"
         echo -ne "\r"
         sleep 1
-        done
-        echo
+done
 ```
