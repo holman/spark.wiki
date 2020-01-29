@@ -235,6 +235,11 @@ spark 1 18 9 4 10 | lolcat -a # Animated rainbow graph
 echo "$(cat /proc/loadavg | cut -d ' ' -f 1-3) $(egrep -c '^processor' /proc/cpuinfo)00 0" | sed 's/\(0\.\|0\.0\|\.\)//g' | spark | tail -n 1 | cut -b 1-9
 ```
 
+### Load average (for Mac)
+```bash
+echo "$(uptime | cut -d ':' -f 5) $(nproc)00 0" | gsed 's/\(0\.\|0\.0\|\.\)//g' | spark | tail -n 1 | cut -b 1-9
+```
+
 ### Load history from `atop`
 
 ```
