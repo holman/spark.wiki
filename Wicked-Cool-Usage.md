@@ -204,6 +204,7 @@ spark 1 18 9 4 10 | lolcat -a # Animated rainbow graph
 ```
 
 ### WiFi link quality ([@cryptix](https://github.com/cryptix))
+For windows signal-strength demo, see [https://github.com/holman/spark/issues/100#issuecomment-586746196](https://github.com/holman/spark/issues/100#issuecomment-586746196)
 ```bash
    if [ $(ifconfig wlan0 | grep UP | wc -l) -eq 1 ]
    then
