@@ -87,7 +87,7 @@ A simple spark in common-lisp by [@sunng87](https://github.com/sunng87)<br />
 
 ### Powershell
 
-[jodrellblank](http://pastie.org/2867807)
+[endowdly](https://github.com/endowdly/PSparklines)
 
 ### Python
 
