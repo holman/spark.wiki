@@ -1,0 +1,1 @@
+lsblk -b -n | awk '{print $4}' | spark  
