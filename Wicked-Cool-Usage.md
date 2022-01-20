@@ -425,6 +425,5 @@ Monitor Bitcoin price in hourly popups via crontab
 
 ```sh
 lsblk -b -n | awk '{print $4}' | spark |
-▁▁▁▁▁▁▁▁▁▁▁▁▁█▄▅▃▁▃▁▁▁▁
 
 ```
