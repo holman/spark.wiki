@@ -424,6 +424,6 @@ Monitor Bitcoin price in hourly popups via crontab
 ### Get list block device ([@cazzhd](https://github.com/cazzhd/))
 
 ```sh
-lsblk -b -n | awk '{print $4}' | spark |
+lsblk -b -n | awk '{print $4}' | spark
 
 ```
