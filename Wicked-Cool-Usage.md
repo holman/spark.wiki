@@ -427,3 +427,37 @@ Monitor Bitcoin price in hourly popups via crontab
 lsblk -b -n | awk '{print $4}' | spark
 
 ```
+
+### Specify upper and lower bounds to accurately scale data ([@nicvenegas](https://github.com/nicvenegas/))
+
+`spark` will scale the minimum & maximum observed values to 0 and full-height,
+respectively. This might not always be what you want, especially with sparse
+data.
+
+For example, if your data represents a count of rainy days in a week, you'd
+get the following (where `3` maps to the block we'd normally think of as zero):
+
+```
+$ spark 3 5
+▁█
+```
+
+Add the following to your shell startup file:
+
+```sh
+function sparkline() {
+  if [[ $# -lt 3 ]]; then
+    echo usage: "$0" lower-bound upper-bound values…
+  else
+    spark "$@" | cut -c3-    
+  fi
+}
+```
+
+And compare
+```
+$ spark 3 5
+▁█
+$ sparkline 0 7 3 5
+▄▆
+```
