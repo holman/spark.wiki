@@ -461,3 +461,27 @@ $ spark 3 5
 $ sparkline 0 7 3 5
 ▄▆
 ```
+### Say hi to this red pandas ([jhuang59](https://github.com/jhuang59))
+
+
+<img width="466" alt="Screen Shot 2025-01-19 at 7 19 21 PM" src="https://github.com/user-attachments/assets/787789ae-9566-4ce0-822d-43c5230be3e6" />
+
+![0064x4](https://github.com/user-attachments/assets/7b114a67-2117-4bca-8a84-299aac1e8cf1)
+
+```
+#!/bin/bash -e
+  
+# Specify the file name
+filename="image2 (7).txt"
+
+# Check if the file exists
+if [[ -f "$filename" ]]; then
+    # Read the file line by line
+    while IFS= read -r line
+    do
+        spark "$line"
+    done < "$filename"
+else
+    echo "File not found: $filename"
+fi
+```
